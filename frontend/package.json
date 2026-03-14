@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "driver.js": "^1.4.0",
+    "framer-motion": "^12.23.18",
+    "recharts": "^3.4.1"
+  }
+}
